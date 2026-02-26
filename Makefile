@@ -54,7 +54,7 @@ update:  ## Run dependency updates
 build: clean $(PROJECT_NAME)
 
 $(PROJECT_NAME):
-	@go build -o $(PROJECT_NAME)$(EXT) ./cmd/$(PROJECT_NAME)
+	@go build -o $(PROJECT_NAME)$(EXT) .
 
 .PHONY: test
 test:  ## Test the project
